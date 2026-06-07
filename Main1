@@ -5,8 +5,8 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
 
-        System.setOut(new PrintStream(System.out, true, "CP866"));
-        Scanner scanner = new Scanner(System.in, "CP866");
+        System.setOut(new PrintStream(System.out, true, "UTF-8"));
+        Scanner scanner = new Scanner(System.in, "UTF-8");
 
         System.out.print("Введите строку a: ");
         String a = scanner.nextLine();
